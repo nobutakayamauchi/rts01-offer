@@ -1,8 +1,8 @@
 {
   "seller": {
     "name": "山内 延天",
-    "trade_name": "risingson",
-    "email": "ultimaterisingson@gmail.com"
+    "trade_name": "RS AI",
+    "email": "yamauchi.rts.office@gmail.com"
   },
   "products": [
     {
@@ -29,6 +29,19 @@
       "price_jpy": 10000,
       "delivery_type": "SERVICE",
       "notes": "既存商品。互換維持"
+    },
+    {
+      "slug": "care-ai-lecture",
+      "name": "介護現場の「困りごと1つ」をAIで解決する個別レクチャー（事前資料付き・60分）",
+      "status": "ACTIVE",
+      "sales_channel": "Stripe Payment Link",
+      "sales_url": "https://buy.stripe.com/eVq5kF6PCbXD0LIdEf3Nm0v",
+      "legal_url": "/legal/products/care-ai-lecture.html",
+      "price_jpy": 29800,
+      "monitor_price_jpy": 19800,
+      "delivery_type": "SERVICE",
+      "notes": "モニター先着3名（Stripeの支払い回数制限で自動終了→通常価格リンクへ案内）",
+      "regular_sales_url": "https://buy.stripe.com/fZucN7de09Pvbqm9nZ3Nm0u"
     }
   ]
 }
